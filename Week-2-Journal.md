@@ -144,7 +144,5 @@
   - An indication that a hardware error exists, such as an error in the CPU, motherboard, or RAM or a stuck key
 - System lockups
   - A symptom of a motherboard, CPU, RAM, or power supply problem
-- Windows Memory Diagnostic Tool
-  - A tool used to thoroughly test RAM. Accessed from a command prompt using the mdsched command or using the Administrative Tools section of the Control Panel > Diagnose Your Computer’s Memory Problems link
 - Flash memory
   - A type of non-volatile memory that holds data when the power is off
