@@ -16,4 +16,135 @@
     - Requires periodic refreshing of the stored 1s and 0s
   - SRAM
     - Stands for static random-access memory
-    - 
+    - Memory that is faster but more expensive than DRAM
+    - Also known as cache memory, or L1, L2, or L3 cache
+- Refresh process
+  - A rewrite of the information inside memory chips
+  - Accomplished inside the DRAM while other processing occurs
+  - Is one reason DRAM chips are slower than SRAM
+- DIP
+  - Stands for dual in-line package
+- SIMM
+  - Stands for single in-line memory module
+  - A memory module used in aged computers
+  - Can sometimes be found as a type of memory in printers
+- DIMM
+  - Stands for dual inline memory module
+  - A style of 168-pin, 184-pin, 240-pin, or 288-pin memory chip normally used for RAM chips on Pentium and higher motherboards
+- SODIMM
+  - Stands for small outline DIMM
+  - A special small DIMM used in laptops and printers
+- Memory module types
+  - SDRAM
+    - Stands for synchronous DRAM
+    - Performs very fast burst memory access
+    - New memory addresses are placed on the address but before the prior memory address retrieval and execution is complete
+    - Synchronizes its operation with the CPU clock signal to speed up memory access
+    - Used with DIMMs
+  - DDR
+    - Stands for double data rate
+    - Sometimes called DDR SDRAM or DDR RAM and developed from SDRAM technology
+    - Can send twice as much data as the older PC133 SDRAM because data is transmitted on both sides of the clock signal (that is, on the rising and falling edges instead of just on the rising edge)
+  - DDR2
+    - Sometimes called DDR2 RAM
+    - Uses 240-pin DIMMs and is not compatible with DDR
+  - DDR3
+    - An upgrade from DDR2 (8-bit prefetch buffer compared to 4-bit with DDR2)
+    - Uses 240-pin DIMMs and is not compatible with DDR2 or DDR
+    - The technology better supports multicore processor-based systems and more efficient power utilization
+  - DDR3L
+    - A DDR3 module that runs at a lower voltage (1.35 V) than the 1.5 V or higher DDR/DDR2/DDR3 modules
+    - Less voltage means less heat and less power consumed
+  - DDR4
+    - Operates at a lower voltage and faster speeds than DDR3 modules
+    - Uses 288-pin DIMMs and is not compatible with DDR, DDR2, or DDR3
+    - Allows for storage up to 512 GB on a single module
+  - DDR4L
+    - Uses a lower voltage (1.05 V) than a standard DDR4 module
+- Heat spreader
+  - Aluminum or copper fittings on memory modules used to dissipate heat
+- Memory features
+  - Parity
+    - A method for checking data accuracy
+  - Non-parity
+    - Chips that do not use any error checking
+  - ECC
+    - Stands for error correcting code
+    - An alternative to parity checking that uses a mathematical algorithm to verify data accuracy
+    - Can detect up to 4-bit memory errors and correct 1-bit memory errors
+    - Is used in higher-end computers and network servers
+  - Non-ECC
+    - Stands for non-error correcting code
+    - Simply modules that do not support ECC
+  - Unbuffered memory
+    - The opposite of registered memory
+    - Used in low- to medium-powered computers
+    - Is faster than registered or fully buffered memory
+  - Buffered memory
+    - Also known as registered memory
+    - Memory module that has extra chips (registers) near the bottom of the module that delay all data transfers by one clock tick to ensure accuracy
+    - Is used in servers and high-end computers
+    - If you install a registered memory module into a system that allows both registered and unbuffered memory, all memory must be registered modules
+  - FBDIMM
+    - Stands for fully buffered DIMMs
+  - SPD
+    - Stands for serial presence detect
+    - A module that has an extra EEPROM that holds information about the DIMM (capacity, voltage, refresh rates, and so on)
+    - The BIOS/UEFI reads and uses this data for best performance
+    - Some modules have thermal sensors (sometimes listed as TS in an advertisement) used to monitor and report memory heat conditions.
+  - Single sided memory
+    - A memory module that has one “bank” of memory, with 64 bits transferred out of the memory module to the CPU
+    - A better term for single-sided memory is single-banked memory
+    - The module might or might not have all of its “chips” on one side.
+  - Double sided memory
+    - A single memory module developed in such a way that it actually contains two memory modules in one container (two banks)
+    - If the motherboard slot has been designed to accept this type of memory module, data is still sent to the CPU 64 bits at a time
+    - This is a way to have more banks of memory on the motherboard without requiring more memory slots
+    - These modules normally have memory chips on both sides, but all modules with chips on both sides are not double-sided memory
+  - Dual voltage memory
+    - A module that can operate at a lower voltage level (thus with less heat) if the motherboard supports this feature
+    - Note that all installed modules must also support the lower voltage for the system to operate in this mode
+  - XMP
+    - Stands for extreme memory profile
+    - A type of memory module that allows the BIOS to configure voltage and timing settings in order to overclock the memory
+- Dual channel memory
+  - A system in which the motherboard memory controller chip handles processing of memory requests more efficiently by handling two memory paths simultaneously
+- MCH
+  - Stands for memory controller hub
+  - had one channel through which all data from the four slots traveled
+- Triple-channel memory
+  - A type of memory execution in which motherboards access three memory modules simultaneously
+- Quadruple-channel memory
+  - A memory type in which a motherboard can access four memory modules simultaneously
+- CL rating
+  - Stands for column address strobe [CAS] latency rating
+  - The amount of time (number of clock cycles) that passes before the processor moves on to the next memory address
+  - Chips with lower access times (CL rating) are faster than those with higher access times (larger numbers)
+- Plan a memory installation steps
+  - Step 1: Determine which chip capacities can be used for the system. Look in the documentation included with the motherboard or computer for this information.
+  - Step 2: Determine how much memory is needed. Ask the users which operating system is installed and which applications they are using (or look yourself). Refer to documentation for each application to determine the amount of RAM recommended. Plan for growth.
+  - Step 3: Determine the capacity of the chips that go in each bank by drawing a diagram of the system, planning the memory population on paper, and referring to the system or motherboard documentation.
+- Virtual memory
+  - A method of simulating extra memory by using the hard disk space as if it were RAM
+- Paging file
+  - A temporary file in hard disk space used by Windows that varies in size depending on the amount of RAM installed, available hard drive space, and the amount of memory needed to run the application. Also known as a swap file
+- Page
+  - In Windows hard disk caching, a 4 KB block of memory space. The operating system swaps or pages the application to and from the temporary swap file (paging file) as needed if RAM is not large enough to handle the application
+- PAE
+  - Stands for physical address extension
+  - A feature provided by Intel that allows up to 64 GB of physical memory to be used for motherboards that support it
+- Performance utility
+  - A utility that monitors memory and other hardware parameters usage aspects
+- Compatibility mode
+  - A Microsoft Windows tool used to emulate older operating systems so that older applications or hardware can be used on a newer operating system
+- VM
+  - Stands for virtual machine
+  - A way for an operating system to appear as a separate computer to each application. One computer that has two or more operating systems installed that are unaware of each other due to virtualization software
+- POST code beep
+  - An indication that a hardware error exists, such as an error in the CPU, motherboard, or RAM or a stuck key
+- System lockups
+  - A symptom of a motherboard, CPU, RAM, or power supply problem
+- Windows Memory Diagnostic Tool
+  - A tool used to thoroughly test RAM. Accessed from a command prompt using the mdsched command or using the Administrative Tools section of the Control Panel > Diagnose Your Computer’s Memory Problems link
+- Flash memory
+  - A type of non-volatile memory that holds data when the power is off
