@@ -27,5 +27,57 @@
 - Sector
   - The smallest amount of storage space on a disk or platter
   - Holds 512 bytes of data
-
+- SSD
+  - Stands for solid-state drive
+  - A drive that uses non-volatile flash memory and no moving parts to store data
+  - It is faster but more expensive than a mechanical hard drive
+- Write amplification
+  - The minimum amount of storage space affected by a request to write data on a solid-state drive
+- Wear leveling
+  - The process of writing and erasing data in different memory blocks of solid-state drives to prolong the life of a drive
+- NAND flash memory
+  - An SSD storage technique in which data is retained even when the device is not powered
+- SLC
+  - Stands for single-level memory cell
+  - A cell that stores 1 bit in a memory cell
+  - Is more expensive and longer lasting than an MLC
+- MLC
+  - Stands for multi-level cell
+  - A cell that stores more than 1 bit in a memory cell that is used in a SSD
+  - Contrast with SLC
+- Hybrid SSD
+  - A drive that has two parts: a mechanical hard drive as well as flash memory used as an SSD
+- SSHD
+  - Stands for solid-state hybrid drive
+  - A drive that contains both a mechanical hard drive and flash memory used as an SSD
+- FCM
+  - Stands for flash cache module
+  - Predicts what data is used and puts that data on an SSD that is separate from the mechanical hard drive
+- IDE
+  - Stands for integrated drive electronics
+  - An interface that evolved into the ATA (now PATA) standard that supports internal storage devices
+- EIDE
+  - Stands for enhanced integrated drive electronics
+  - Signifies two IDE connectors (four devices)
+  - Support of the ATAPI standard
+- PATA
+  - Stands for parallel ATA
+  - A technology used with IDE devices that allows two devices per channel
+- SATA
+  - Stands for serial ATA
+  - A point-to-point architecture for IDE devices that provides faster access for attached devices
+- SAS
+  - Stands for serial attached SCSI
+  - SAS devices connect in a point-to-point bus
+  - Used in the enterprise environment in which high reliability and high mean between failures is important
+- NAS drive
+  - A drive used in a network-attached storage device that costs more than a drive of the same capacity used in a PC
+- SATA cable
+  - A cable used to connect one SATA device to a motherboard SATA port
+- M.2
+  - A type of connector that allows attachment of modules of varying size
+  - First found in mobile devices
+  - Used for SSDs but now found on desktop motherboards
+- NVMe
+  - Stands for non-volatile memory express
 NEED TO FINISH
