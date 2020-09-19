@@ -80,4 +80,342 @@
   - Used for SSDs but now found on desktop motherboards
 - NVMe
   - Stands for non-volatile memory express
-NEED TO FINISH
+  - A technology used with SSDs that provides fast performance when accessing NAND flash memory
+- SATA 1
+  - A SATA device that has a maximum transfer rate of 1.5 Gb/s
+- SATA 2
+  - A SATA device that has a maximum transfer rate of 3 Gb/s
+- SATA 3
+  - A SATA device that has a maximum transfer rate of 6 Gb/s
+- SCSI connector
+  - A serial attached SCSI (SAS) drive connector is like the SATA data and power connector combined into one connector
+- eSATA
+  - Stands for external serial ATA
+  - A port used to connect external SATA devices into a computer
+- SCSI cable
+  - A serial attached SCSI (SAS) drive cable that attaches from the SAS drive to a SATA controller that is capable of supporting a SAS drive
+- Steps for installing a storage device
+  - Step 1: Keep the drive in the protective antistatic container until you are ready for the installation. Then use proper antistatic handling procedures when installing the drive and handle the drive by the edges; avoid touching the drive electronics and connectors
+  - Step 2: Turn off the computer and remove the computer power cord before installing the drive
+  - Step 3: Physically mount and secure the device in the computer and attach the proper cable
+  - Step 4: Reconnect the power cord and power on the computer. Configure the BIOS/UEFI, if necessary
+  -  Step 5: If a hard drive is being installed, prepare the drive for data
+- Master
+  - A jumper setting used to configure a PATA IDE device
+  - The controlling device on the interface
+- Slave
+  - An IDE setting for the second device added to a cable
+  - Should be a slower device than the master
+- Cable select
+  - A setting used on PATA IDE devices when a special cable determines which device is the master and which one is the slave
+- Mount
+  - To make a dive available and recognizable to the operating system through the diskpart command utility
+- Steps to install an internal SSD
+  - Step 1: Power off the computer, remove the power cord, and locate an empty drive bay, a power connector of the appropriate type (or buy a converter), and an available SATA/PATA port or free PATA connector on a PATA cable
+  - Step 2: Attach mounting brackets to the SSD. Mounting brackets may have to be purchased separately, may be provided with the drive, or may be provided with the computer
+  - Step 3: Slide the SSD into the drive bay and secure it, if necessary
+  - Step 4: Connect the data cable from the motherboard or adapter to the drive
+  - Step 5: Attach a power cable to the SSD
+  - Step 6: Reinstall the computer cover, reattach the power cord, and power on the computer
+- Steps to install an external SSD
+  - Step 1: Attach the appropriate USB or eSATA cable from the drive to the computer
+  - Step 2: Power on the SSD. The system should recognize the new drive
+- AHCI
+  - Stands for advanced host controller interface
+  - One mode of operation for SATA drives
+  - Enables SATA devices to be inserted or removed when power is applied
+  - Communication exists between the host controller and attached SATA devices
+- Partitioning
+  - A process that can divide a hard drive so that the computer see more than one drive
+- High-level formatting
+  - A process that sets up the file system for use by the computer
+  - It is the third and last step in preparing a hard drive for use
+- Disk management
+  - A Windows tool used to partition and manage hard drives
+- File system
+  - Defines how data is stored on a drive
+- File systems
+  - CFDS
+    - Stands for compact disk file system
+    - A file system for optical media
+  - FAT
+    - Stands for file allocation table
+    - A method of organizing a computer's file system
+  - FAT32
+    - A file system that supports hard drives up to 2 TB in size
+  - ExFAT
+    - A file system type that improves upon FAT32 by having a theoretical maximum file size of 16 EB, maximum volume size of 64 ZB (but 512 TB is the current limit), smaller cluster sizes than FAT32, and an increased number of files allowed in a directory
+    - Created for external storage media such as flash drives and hard drives for saving images/video
+  - NTFS
+    - Stands for new technology file system
+    - The file system used with Microsoft operating systems today
+    - Offers encryption, compression, larger file sizes, and longer filenames
+  - HFS
+    - Stands for hierarchical file system
+    - A type of file system used with Apple computers that has been upgraded to HFS+ and then later upgraded to Apple File System (APFS)
+  - NFS
+    - Stands for network file system
+    - An open standard protocol used for sharing files across a network
+  - Ext3
+    - Stands for third extended file system
+    - A file system type used in Linux-based operating systems that introduced journaling
+  - Ext4
+    - Stands for fourth extended file system
+    - A file system type used in Linux-based operating systems that supports larger volumes and file sizes than ext3
+- Cluster
+  - The minimum amount of space that one saved file occupies
+- Primary partition
+  - The first detected drive partition on a hard drive that has been configured with a basic disk
+- Extended partition
+  - A hard drive division
+- Logical drives
+  - A division of an extended partition into separate units, which appear as separate drive letters
+- Volume
+  - A section of a storage device that receives a drive letter and to which data can be written
+- MBR
+  - Stands for master boot record
+  - A program that reads the partition table to find the primary partition used to boot the system
+- System partition
+  - A type of active hard drive partition that contains the hardware-specific files needed to load the operating system
+- Boot partition
+  - A type of partition found in Windows that contains the operating system
+  - Can be in the same partition as the system partition, which is the part of the hard drive that holds specific files
+- HPA
+  - Stands for host protected area
+  - A hidden part of the hard drive that is used to reinstall the operating system
+  - It sometimes contains applications that installed when the computer was sold
+  - Using one reduces the amount of hard drive space available to the operating system
+- GPT
+  - Stands for GUID )globally unique identifier) partition table
+  - A type of partition table available in 64-bit Windows editions
+  - Can have up to 128 partitions and volumes up to 18EB
+- Quick format
+  - During an installation process
+  - A function used to prepare a hard drive partition but not identify and mark bad sectors so that they will not be used for data storage
+- Full format
+  - During an installation process to partition a hard drive
+  - Identifies and marks bad sectors on the drive so they will not be used for data storage
+- DBR
+  - Stands for DOS boot record
+  - An area of a disk that contains system files
+- Boot sector
+  - A section of a disk that contains information about the system files (the files used to boot the operating system
+  - Previously called DBR
+- Logical disk management terms
+  - Basic storage
+    - One of the two types of storage
+    - What has traditionally been known as a partition
+    - Is the default that is used by all operating systems
+  - Basic disk
+    - Any drive that has been partitioned and set up for writing files
+    - Has primary partitions, extended partitions, and logical drives contained within the extended partitions
+  - Dynamic storage
+    - The second type of storage; contrast with basic storage
+    - Allows you to create primary partitions, logical drives, and dynamic volumes on storage devices
+    - More powerful than basic storage in that it allows creation of simple, spanned, or striped volumes using dynamic disks
+  - Dynamic disk
+    - A disk made up of volumes
+    - A volume can be the entire hard disk, parts of the hard disk combined into one unit, and other specific types of volumes, such as single, spanned, or striped volumes
+    - Cannot be on a removable drive
+  - Simple volume
+    - Disk space allocated from one hard drive
+    - The space does not have to be contiguous
+  - Spanned volume
+    - Disk space created from multiple hard drives
+    - AKA JBOD
+      - Stands for "just a bunch of disks"
+    - Windows writes data to a spanned volume in such a way that the first hard drive is used until the space is filled
+    - Then, the second hard drive's space is used for writing
+    - This continues until all hard drives in the spanned volume are utilized
+  - Striped volume
+    - Disk space in which data is written across 2 to 32 hard drives
+    - Is different from a spanned volume in that the drives are used alternately
+    - Another name for this is striping, or RAID 0
+  - System volume
+    - Disk space that holds the files needed to boot the operating system
+  - Boot volume
+    - Disk space that holds the remaining operating system files
+    - Can be the same volume as the system volume
+  - RAW volume
+    - A volume that has never had high-level formatting performed and that does not contain a file system
+- Extend (partition)
+  - The act of making a partition larger
+- Split (partition)
+  - The act of dividing a particular space on a storage device
+- Shrink (partition)
+  - The act of making a hard drive section smaller
+- Drive array
+  - The use of two or more hard drives configured for speed, redundancy, or both
+- RAID
+  - Stands for redundant array of independent (or inexpensive) disks
+  - Allows writing to multiple hard drives for larger storage areas, better performance, and fault tolerance
+- Steps for configuring hardware RAID
+  - Step 1: Ensure that the motherboard ports that you want to use are enabled
+  - Step 2: Ensure that you have RAID drivers for the hard drives used in the RAID
+  - Step 3: Physically install and cable the hard drives
+  - Step 4: Enter BIOS/UEFI and enable RAID
+  - Step 5: Configure RAID in BIOS/UEFI or through a special key sequence to enter the RAID BIOS configuration
+  - Step 6: Install Windows on a RAID by using the Custom (Advanced) Installation option
+- Disk striping
+  - Data is alternatively written on two or more hard drives, thus providing increased system performance
+  - Another name for RAID 0
+- RAID 0
+  - A type of RAID that enables data to be alternatively written on two or more hard drives but be seen bu the system as one logical drive
+  - Does not protect data if a hard drive fails; it increases only system performance
+- RAID 1
+  - A type of RAID that protects against hard drive failures
+  - Requires two drives at a minimum
+  - Also called disk mirroring or disk duplexing
+- Disk mirroring
+  - A process that protects against hard drive failure by using two or more hard drives and one disk controller
+  - The same data is written in both drives
+  - If one hard drive fails, the other hard drive continues to function
+- RAID 10
+  - A RAID condition in which a mirrored set and a striped set are combined
+  - Takes four hard drives as a minimum
+- RAID 5
+  - Described putting data on three or more hard drives, with one of the three drives used for parity
+- Hot swappable
+  - Described hardware that can be installed while power is applied
+- RAID BIOS/UEFI configuration settings
+  - SATA mode: AHCI Mode
+    - A mode that may mean that hot swapping is supported
+    - A set of commands can be used to increase storage performance
+  - SATA mode: RAID Mode or Discrete SATA Mode
+    - Allows you to select a particular RAID level and the drives associated with the RAID
+  - SATA drives: Detected RAID Volume
+    - Usually an information screen that shows the type of RAID configured, if any
+  - SATA drives: eSATA Controller Mode
+    - Allows configuration of RAID through the eSATA port
+  - SATA drives: eSATA Port x Hot Plug Capability
+    - Allows hot swapping to be enabled or disabled for eSATA ports
+- Tape drives
+  - A means of backup used with servers
+- Windows Storage Spaces
+  - A Windows 8/10 technology that allows the combination of different types of storage devices into one writable space
+- Storage pool
+  - A Microsoft Windows 8/10 technology that allows the creation of a storage area that is made from two or more physical drives that can be different types, such as an internal SATA drive and an external USB drive
+- Storage space
+  - A virtual disk created from available space in a storage pool
+- Three types of storage spaces
+  - Simple
+    - Data is striped across physical disks
+    - No resiliency is provided
+    - Provides the highest performance but there is a loss of data if one disk fails
+  - Parity
+    - Data is striped across the physical disks
+    - Includes parity information
+    - Slows performance
+  - Mirror
+    - Data is striped across the physical disks
+    - The same data is copied from the highest level of resiliency
+- Steps to create a storage space
+  - Step 1: Access the Storage Spaces Windows Control Panel link. Select "Create a new pool and storage space"
+  - Step 2: Select the drives to be used and then select "Create Pool"
+  - Step 3: Name the storage space and select the drive letter, file system, resiliency type, and pool size, and the select "Create Storage Space"
+- File recovery software
+  - An application used to recover data from a storage device
+- Lost clusters
+  - A sector on a disk that the file allocation table cannot associate with any file or directory
+- Disk cleanup
+  - A Windows utility that helps free up hard drive space by emptying the Recycle Bin
+  - Removing temporary files, removing temporary Internet files, removing offline files, and so on
+- Disk cleanup file removal
+  - Downloaded program files
+    - Java applets and ActiveX controls that might be downloaded automatically when a particular website is accessed
+  - Temporary Internet files
+    - Frequently accessed web pages stored on the hard drive for quicker access
+  - Offline web pages
+    - Web pages that can be retrieved from the hard drive even when the computer does not have Internet connectivity
+  - Recycle Bin files
+    - Files marked for deletion that are still stored on the hard drive until the Recycle Bin is emptied
+  - Setup log files
+    - Files created by Windows when the configuration has changed
+  - System error memory dump files
+    - Data from memory at the time of a blue screen of death (BSOD) crash
+  - Temporary files
+    - Files generated by programs that are usually deleted when the application is closed
+  - Thumbnails
+    - Copies of pictures, videos, and document thumbnails that display quickly when a folder is opened if thumbnails view is being used
+  - Per user archived/queued Windows error report
+    - Files used for error reporting and when checking for possible solutions
+  - System archived/queued Windows error report
+    - Files used for error reporting and when checking for possible solutions
+- Defragmentation
+  - A process of reordering and placing files in contiguous sectors
+- Drive not recognized
+  - A storage device error condition that indicates something is wrong with the physical settings, BIOS/UEFI settings, or cabling, or that there is a lack of power
+- BSOD
+  - Stands for blue screen of death
+  - The monitor screen displays all blue and the computer locks or is nonfunctional
+  - In Windows
+- Loud clicking noise
+  - A symptom that a mechanical hard drive is failing
+- Fails to boot
+  - An error condition that occurs when a boot device such as a hard drive is not responding
+- OS not found message
+  - An issue when the boot order in the BIOS/UEFI is incorrect, the hard drive does not contain an operating system, or there is an issue with the drive that contains the operating system being recognized by the computer
+- S.M.A.R.T.
+  - Stands for self-monitoring, analysis, and reporting technology
+  - A feature that allows a storage device to send messages about possible failures or data loss
+  - Configuration setting located in the BIOS/UEFI
+- S.M.A.R.T. errors
+  - Reallocated sectors count
+    - The number of sectors that were marked as bad
+    - Causing the data within those sectors to be moved
+  - Spin retry
+    - The number of times the drive was not up to speed in order to read and write from the drive
+  - SATA downshift error count or runtime bad block count
+    - The number of data blocks that contained uncorrectable errors
+  - Reported uncorrectable errors
+    - The number of uncorrectable errors detected
+  - Reallocation event
+    - How many times data had to be remapped
+  - Soft read error rate or TA counter detected
+    - The number of off-track errors
+- Slow performance
+  - An indication that a computer system is operating in a less-than-efficient manner
+  - Could be caused by lack of hard drive space, not enough memory, a poorly performing application, malware, or insufficient CPU cores/speed
+- Read/write failure
+  - An error condition that indicates a hard drive has a defective area
+- Proprietary crash screen
+  - An error condition on a particular computer or application that is unique to the manufacturer
+- Spinning pinwheel
+  - An error indication that can indicate a lack of response from the hard drive and/or a particular application
+  - Commonly seen in macOS
+- Drive status
+  - A storage device state that can be viewed in Windows Disk Management
+- Disk management status states
+  - Active
+    - The bootable partition is ready to use
+    - Usually on the first hard drive
+  - Dynamic
+    - An alternative to the basic disk
+    - Has volumes instead of partitions
+    - Types pf volumes include simple volumes, volumes that span more than one drive, and RAID volumes
+  - Failed
+    - The basic disk or dynamic volume cannot be started; the disk or volume could be damaged; the file system could be corrupted; or there may be a problem with the underlying physical disk (turned on, cabled correctly) or with an associated RAID drive
+  - Foreign
+    - A dynamic disk from another computer has just been installed
+  - Healthy
+    - The drive is ready to be used
+  - Not initialized
+    - A basic disk is not ready to be used
+  - Invalid
+    - The operating system cannot access the dynamic disk
+  - Offline
+    - Ensure that the physical disk is turned on and cabled correctly
+  - Online (errors)
+    - Use the hard drive Error-checking tool
+  - Unallocated
+    - Space on a hard drive has not been partitioned or put into a volume
+  - Unknown
+    - A new drive has not been initialized properly
+  - Unreadable
+    - The drive has not had time to spin up
+- RAID not found
+  - An error condition that sometimes occurs with a power failure or surge, misconfiguration in BIOS/UEFI, system upgrade, application upgrade, or new application installation
+- RAID stops working
+  - An error condition that requires using the Windows Disk Management tool to verify the status of the drives used in the RAID
+- Phone communication skills
+  - An important skill set for technicians when talking to users and supporting them over the phone
