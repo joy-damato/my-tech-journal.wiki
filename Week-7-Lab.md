@@ -137,7 +137,11 @@ I think this is more helpful because it shows a list of all the commands that yo
 
 
 SUBMISSION SUMMARY:
-    • Answers to questions #1 through #4 in ‘Processes’
-    • Answer to questions #3 and #6 in ‘Autoruns’
-    • CSV file from question #5 in ‘Autoruns.’  Upload it along with the link to your GitHub submission for this week.
-    • Answers to questions #3 and #5 in ‘Disk Utilities’
+
+Answers to questions #1 through #4 in ‘Processes’
+
+Answer to questions #3 and #6 in ‘Autoruns’
+
+CSV file from question #5 in ‘Autoruns.’  Upload it along with the link to your GitHub submission for this week.
+
+Answers to questions #3 and #5 in ‘Disk Utilities’
