@@ -1,0 +1,135 @@
+# Week 8 Journal
+## Introduction to Operating Systems
+
+**32-Bit vs 64-Bit Operating Systems:**
+- 32-bit architecture
+  - A device that has a processor that can handle 32 bits at one time
+- 64-bit architecture
+  - A device that has a processor that can handle 64 bits at one time
+
+**Table: 32-bit and 64-bit Windows**
+
+| **32-bit Windows** | **64-bit Windows** |
+| ------------------ | ------------------ |
+| 32-bit or 64-bit processor | 64-bit processor |
+| 4 GB RAM limitation (that is, the operating system can view no more even if more RAM is installed) | Up to 2,048 GB RAM supported, depending on the version of Windows used |
+| 32 bits processed at a time | 64 bits processed at a time |
+| 32-bit drivers required | 64-bit device drivers required, and they must be digitally signed |
+| 32-bit applications and some support for older 16-bit applications | 32- or 64-bit application support; 16-bit application support using the Program Compatibility Wizard or downloading and using Windows XP Mode in Windows 7; use the Program Compatibility Troubleshooter to help with running older applications |
+| Use of DEP (Data Execution Prevention), which prevents a specific type of security attack by using both hardware and software technology | "Always -on" DEP support for-bit processes |
+| N/A | Protection for the operating system kernel (the core of the operating system), better support for multiple processors |
+
+- RAM limitation
+  - The maximum amount of memory that an operating system can recognize
+  - Even if a system has more installed, the operating system will not be able to use that extra memory
+
+**End-of-life Concerns:**
+- End-of-life
+  - A term used with hardware or software that typically means the vendor no longer supports the product
+- Consequences of end-of-life
+  - Security threats - the operating system becomes far more vulnerable to security threats
+    - An operating system that is no longer supported by a vendor can present a problem in that it becomes a risk to the business due to lack of security updates
+  - Software incompatibility - software vendors often cannot guarantee that new applications will be compatible with older operating systems
+  - Compliance issues - regulated industries, such as health care and e-commerce, deal with sensitive data
+    - It is dangerous to entrust critical information to an outdated and possibly insecure system
+  - Operating costs - it costs a lot to maintain and fix bugs in unsupported software
+  - Performance and reliability - software, as it ages, can grow slow or fail to always perform as expected
+
+**Update Concerns:**
+- Potential problems with updating operating systems
+  - Insufficient hardware - normally, a new operating system requires better hardware than the previous version
+    - Hardware requirements should be checked before doing an upgrade
+    - Insufficient hardware may cause a new operating system to run slowly
+    - Often a fast processor and more memory are required, but other components may also need to be upgraded
+  - Setup errors and freezes - such problems could be caused by insufficient disk space, RAM, or drivers
+  - Drivers - often cause trouble related to operating system upgrades
+    - Unfortunately, sometimes vendors don't update their drivers to work with the newest systems, and this may mean you need to buy a new card or other component
+  - Application incompatibilities - there are some workarounds that can be tried to get an older application to work with a new operating system, but sometimes the best course of action is to upgrade the application to a compatible version
+  - Data loss - can be tragic, but it is the most preventable of all possible problems
+    - User data should be stored on a different partition or physical hard disk, a different server, or in the cloud and backed up regularly
+
+**Compatibility Concerns:**
+- Compatibility
+  - A feature of hardware or software that allows functionality on multiple models
+- Forward compatibility
+  - A design feature in software that means a system should be able to accept input intended for a later version
+- Upward compatibility
+  - A technique used by a software manufacturer when a product is designed in such a way that it can accept input intended for a future version
+  - Another name for forward compatibility
+- Backward compatibility
+  - In software, the ability of an application to run on older operating systems
+- Extensible software
+  - Software that is easily upgraded
+
+**Filenames and Extensions:**
+- Subfolder
+  - A folder contained within another folder that might also be called a subdirectory
+- Subdirectory
+  - A directory contained within another directory,
+  - Also called subfolders
+- Library
+  - Windows storage that is similar to a folder but that is automatically indexed for faster searching
+- Extension
+  - In operating systems, the three or more characters following the filename and a period (.)
+  - Associates the file with a particular application that executes the file
+
+**Table: Common file extensions**
+
+| **Extension** | **Purpose or application** |
+| ------------- | -------------------------- |
+| AAX | Audible enhanced audio file |
+| AI | Adobe Illustrator or Corel Trace file |
+| BAT | Batch file, for executing commands from one file |
+| BMP | Bitmap file |
+| CAB | Cabinet file, a compressed file that holds operating system or application files |
+| COM | Command file, an executable file that opens an application or a tool |
+| DLL | Dynamic Link Library file, contained executable code that can be used by more than one application and is called upon from other code already running |
+| DOC or DOCX | Microsoft Word file |
+| DRV | Device driver, a piece of software that enables an operating system to recognize a hardware device |
+| EPS | Encapsulated PostScript file |
+| EXE | Executable file, a file that opens an application |
+| GIF | Graphics interchange file |
+| HLP | Windows-based help file |
+| INF | Information or setup file |
+| INI | Initialization file, used in older Windows environments |
+| JPG or JPEG | Joint Photographic Experts Group graphics file |
+| MPG or MPEG | Movie clip file |
+| ONE | Microsoft OneNote file |
+| PCX | Microsoft Paintbrush file |
+| PDF | Adobe Acrobat portable document format file |
+| PNG | Microsoft Paint or Snipping Tool graphics file |
+| PPT or PPTX | Microsoft PowerPoint file |
+| RTF | Rich text format file |
+| TIK or TIFF | Tag image file |
+| TXT | Text file |
+| VXD | Virtual device driver |
+| WPS | Microsoft Works text file |
+| WRI | Microsoft WordPad file |
+| XLS or XLSX | Microsoft Excel file |
+| ZIP | Compressed file |
+
+**Table: Windows Explorer display options**
+
+| **Windows 7 option** | **Explanation** |
+| -------------------- | --------------- |
+| List | File/folder name shown |
+| Details | File/folder shown with size, extension, and modification date |
+| Small icons | Small graphics with the file or folder name shown under the icon |
+| Content | Reduced size icons with file/folder contents shown |
+| Tiles | Multiple columns of file/folder icons with name, application, and size shown |
+| Medium icons, large icons, extra large icons | Varying size file/folder icons |
+
+**Introduction to Windows Control Panel Utilities:**
+- Control panels
+  - A Windows utility that allows computer configuration such as adding or removing software, adding or removing hardware, configuring a screen saver, adjusting a monitor, configuring a mouse, installing networking components, and so on
+
+**Table: Common Windows 7 Control Panel categories**
+
+| **Control Panel category** | **Subcategory** | **Function** |
+| -------------------------- | --------------- | ------------ |
+| System and Security | Backup and Restore | Save or restore files and folders to or from a different location |
+| | System | View basic computer properties, such as RAM, processor type, and computer name |
+| | Windows Update | Customize how updates are received and installed | 
+| | Power Options | Configure power saving modes |
+| | Administrative Tools | Free up hard disk space, manage hard drive partitions, schedule tasks, and view event logs |
+| 
