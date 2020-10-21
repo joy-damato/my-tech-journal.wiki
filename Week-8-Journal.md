@@ -132,4 +132,60 @@
 | | Windows Update | Customize how updates are received and installed | 
 | | Power Options | Configure power saving modes |
 | | Administrative Tools | Free up hard disk space, manage hard drive partitions, schedule tasks, and view event logs |
-| 
+| | Action Center | View personal information, view a history of computer problems, view performance information, configure backup, troubleshoot problems, and restore the computer to a previous point |
+| | Windows Firewall | Enable and customize security features |
+| | Windows Update | Customize how updates are received and installed |
+| | Windows Defender | Scan the computer for unwanted software
+| | BitLocker Drive Encryption | Change or use encryption options |
+| Network and Internet | Network and Sharing Center | Check the status and modify network-related settings as well as share files, folders, and devices on the network |
+| | Internet Options | Customize Internet Explorer |
+| | People Near Me | Configure the computer for software such as Windows Meeting Place |
+| | Sync Center | Synchronize mobile devices or network shares |
+| | HomeGroup | View and change sharing and password options | 
+| Hardware and Sound | Devices and Printers | Add/remove/configure/remove devices, scanners, cameras, printers, and mice as well as access Device Manager |
+| | AutoPlay | Change how media is automatically handled when a disc, flash drive, or type of file is added or inserted |
+| | Sound | Manage audio devices and change sound schemes |
+| | Power Options | Configure power saving modes |
+| | Keyboard | Customize keyboard settings |
+| | Phone and Modem Options | Install a modern and control modem and pone dialing properties |
+| | Game Controllers | Add, remove, and customize USB joysticks, gamepads, and other gaming devices |
+| | Pen and Input Devices | configure pen options for a tablet PC |
+| | Color management | View/change advanced color settings on disc plays, scanners, and printers
+| | Tablet PC Settings | Configure tablet and screen settings on a tablet PC
+| | Display | Adjust resolution, configure an external display, or make text larger/smaller |
+| | Bluetooth Devices | Install, configure, and adjust Bluetooth wireless devices |
+| Programs | Programs and Features | Uninstall and change programs as well as enable/disable Windows features such as games, Telnet server, Telnet client, TTP client, and print services |
+| | Windows Defender | Scan the computer for unwanted software |
+| | Default Programs | Remove a startup program, associate a file extension with a particular application, or elect the program used with a particular type of file |
+| | Desktop Gadgets | Add/remove/restore desktop interactive objects |
+| Mobile PC | Windows Mobility Center | Adjust laptop screen brightness, audio volume, wireless enabling and strength status, presentation settings, and external display control |
+| | Power Options | Used on laptops to configure power saving modes |
+| | Personalization | Assign visual and sounds such as the Windows theme used |
+| | Tablet PC Settings | Used on mobile devices to calibrate the screen, set tablet buttons, and control screen rotation |
+| | Pen and Input Devices/Touch | Used on laptops to change pen settings, enable flicks, change touch input, and change handwriting settings |
+| | Sync Center | Configure synchronization options, view sync settings, conflicts, and results, and manage offline files |
+| User Accounts and Family Safety | User Accounts | Add, remove, or modify accounts on the computer |
+| | Parental Controls | Create a user that has security control settings available for children |
+| | Windows CardSpace | Manage relationships and information such as a user ID and password for websites and online services; the personal card information is kept encrypted on the local hard drive |
+| | Credential Manager | Store username/password in a vault for easy logon to sites and/or computers |
+| Appearance and Personalization | Personalization | Assign visuals and sounds such as the Windows theme |
+| | Taskbar and Start menu | Customize the Start menu and taskbar by adding or removing icons |
+| | Fonts | Customize available fonts |
+| | Folder Options | Configure how folders are viewed and acted upon, included what files are seen |
+| Clock, Language, and Region | Date and Time | Configure time, date, time zone, and clocks for different time zones |
+| | region and Language Options | Configure the format for date, time, currency, and so on that are region-specific options; also used to customize keyboard settings |
+| Additional Options | | Holds special Control Panel utilities that are system specific, such as an NVIDIA video display or Java Control Panel |
+
+**Windows Registry:**
+- Registry
+  - A central Windows database file that holds hardware and software configuration information
+- User profile
+  - All settings associated with a specific user, including desktop settings, network configurations, and applications that the user has access to; it is part of the registry
+
+**Table: Windows registry subtrees**
+
+| **Registry subtree** | **Subtree function** |
+| -------------------- | -------------------- |
+| Hkey_Local_Machine | Holds global hardware configuration. Included in the branch is a list of hardware components installed in the computer, the software drivers that handle each component, and the settings for each device. This information is not user specific.  |
+| Hkey_Users | Keeps track of individual users and their preferences |
+| Hkey_Current_User | Holds 
