@@ -188,4 +188,6 @@
 | -------------------- | -------------------- |
 | Hkey_Local_Machine | Holds global hardware configuration. Included in the branch is a list of hardware components installed in the computer, the software drivers that handle each component, and the settings for each device. This information is not user specific.  |
 | Hkey_Users | Keeps track of individual users and their preferences |
-| Hkey_Current_User | Holds 
+| Hkey_Current_User | Holds a specific user's configuration, such as software settings, how the desktop appears, and what folders the user has created |
+| Hkey_Current_Config | Holds information about the hardware profile that is used when the computer first boots |
+| Hkey_Classes_Root | Holds file associations and file links. The information held here is what allows the correct application to start when you double-click a filename in Windows Explorer/File Explorer or My Computer/Computer (provided that the file extension is registered) |
