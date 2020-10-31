@@ -29,11 +29,11 @@ Copy the output to your GitHub submission and put asterisks next to the IP Addre
 
 **Server:  ns.champlain.edu**
 
-**Address:**  **216.93.145.253**
+**Address:**  **216.93.145.253****
 
 **Name:    champlain.edu**
 
-**Address:**  **208.115.107.132**
+**Address:**  **208.115.107.132****
 
 ## Part 2: Ping
 Type
