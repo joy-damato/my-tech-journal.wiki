@@ -1,4 +1,4 @@
-# SYS140 - Week 7
+# Week 7 Lab: Processes and Disks
 
 ## Instructions: (Follow instructions carefully!)
 
