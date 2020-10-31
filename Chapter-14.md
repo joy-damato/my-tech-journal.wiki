@@ -1,5 +1,5 @@
 # Week 8 Journal
-## Introduction to Operating Systems
+## Chapter 14: Introduction to Operating Systems
 
 **32-Bit vs 64-Bit Operating Systems:**
 - 32-bit architecture
