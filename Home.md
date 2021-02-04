@@ -1,4 +1,4 @@
 # Joy's Tech Journal
 ## Courses
-* [[SYS-140-01]]
-* [[NET-150-03]]
+* [[SYS140]]
+* [[NET150]]
