@@ -5,9 +5,13 @@
 **Useful Commands:**
 
 passwd --> used to change password for user
+
 whoami --> identifies user name
+
 sudo -i --> makes user turn into root user
+
 ping -c1 (IP address) --> enters IP addresses into table that maps the remote ip address (the destination of your ping) to its IP address
+
 arp -a --> displays arc cache
 
 How to add administrative user:
