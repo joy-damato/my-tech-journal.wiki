@@ -1,4 +1,4 @@
-# Chapter 4 - Wireless Networking
+# Chapter 4: Wireless Networking
 
 **4-2 The IEEE 802.11 Wireless LAN Standard:**
 
