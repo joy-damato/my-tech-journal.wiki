@@ -7,5 +7,7 @@
 **Useful Commands:**
 
 show mac-address-table --> used in router CLI mode, shows mac address table
+
 Switch> enable --> turns into admin mode in CLI mode
+
 Hover over PCs to preview MAC and IP addresses
