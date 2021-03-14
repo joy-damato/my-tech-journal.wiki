@@ -1,0 +1,115 @@
+# Chapter 3 - Physical Layer Cabling: Fiber Optics
+
+**3-2 The Nature of Light:**
+
+- Refractive index
+  - The ratio of the speed of light in free space to its speed in a given material
+- Infrared light
+  - Light extending from 680 nm up to the wavelengths of the microwaves
+- Optical spectrum
+  - Light frequencies from the infrared on up
+- Cladding
+  - Material surrounding the core of optical fiber, which must have a lower index of refraction to keep the light in the core
+- Numerical aperture
+  - A measure of a fiber's ability to accept light
+- Multimode fiber
+  - A fiber that supports many optical waveguide modes
+- Pulse dispersion
+  - Stretching of received pulse width because of multiple paths taken by the light
+- Graded-index fiber
+  - Fiber in which the index of refraction is gradually varied with a parabolic profile
+- Long haul
+  - The transmission of data over hundreds or thousands of miles 
+- Mode field diameter
+  - The actual guided optical power distribution, which is typically a micron or so larger than the core diameter
+  - Single-mode fiber specifications typically list the mode field diameter
+
+**3-3 Fiber Attenuation and Dispersion:**
+
+- Scattering
+  - An attenuation factor caused by refractive index fluctuations, which accounts for 96% of attention loss
+- Absorption
+  - Light interaction with the atomic structure of the fiber material
+  - Also involves the conversion of optical power to heat
+- Macrobending
+  - Loss due to light breaking up and escaping into the cladding
+- Microbending
+  - Loss caused by very small mechanical deflections and stress on the fiber
+- Dispersion
+  - Broadening of a light pulse as it propagates through a fiber strand
+- Zero-dispersion wavelength
+  - The point where the dispersion is actually zero
+- Dispersion compensating fiber
+  - Fiber that acts as an equalizer
+    - Canceling dispersion effects and yielding close to zero dispersion in the 1550 nm region
+- Fiber Bragg grating
+  - A short strand of modified fiber that changes the index of refraction and minimizes intersymbol interference
+- DL
+  - Diode laser
+- LED
+  - Light-emitting diode
+- Distributed feedback (DFB) laser
+  - A more stable laser
+  - Suitable for use in DWDM systems
+- Dense wavelength division multiplexing (DWDM)
+  - A system that incorporates the propagation of several wavelengths in the 1550 nm range for a single fiber
+- Vertical cavity surface emitting lasers (VCSELs)
+  - Lasers with the simplicity of LEDs and the performance of lasers
+- Tunable laser
+  - A laser in which the fundamental wavelength can be shifted a few nanometers, which is ideal for traffic routing in DWDM systems
+- Fiber. light pipe, glass
+  - Terms used to describe a fiber-optic strand
+- Isolator
+  - An inline passive device that allows optical power to flow only in one direction
+- Received signal level (RSL)
+  - The input signal level to an optical receiver
+- Fusion splicing
+  - A long-term splicing method in which two fibers are fused or welded together
+- Mechanical splices
+  - Two fibers joined together with an air gap, requiring an index-matching gel to provide a good splice
+- Index-matching gel
+  - A jellylike substance that has an index of refraction much closer to glass than to air
+- OTDR
+  - Optical time-domain reflectometer
+- SC, ST, FC, LC, MT-RJ
+  - Typical fiber connectors
+
+**3-5 Optical Networking:**
+
+- SONET/SDH
+  - Synchronous Optical Network/Synchronous Digital Hierarchy
+  - Protocol standards for optical transmission in long-haul communication
+- STS
+  - Synchronous transport signal
+- FTTC
+  - Fiber-to-the-curb
+- FTTH
+  - Fiber-to-the-home
+- FTTB
+  - Fiber-to- the-business
+- FTTD
+  - Fiber-to-the-desktop
+- Optical ethernet
+  - Ethernet data running over a fiber link
+- Fiber cross-connect
+  - An optical patch panel used to interconnect fiber cables
+- IDC
+  - Intermediate distribution closet
+- IC fibers
+  - Interconnect fibers
+- GBIC
+  - Gigabit Interface Converter
+- SFP
+  - Small form-factor pluggable
+- XENPAK, XPAK, X2, XFP, SFP+
+  - 10 Gigabit interface adapters
+- Logical fiber map
+  - A map that shows how fiber is interconnected and data is distributed throughout a campus
+- Physical fiber map
+  - A map that shows the routing of fiber and also shows detail about the terrain, underground conduit, and entries into buildings
+- Mm
+  - Multimode
+- Sm
+  - Single-mode
+- Backbone
+  - The main fiber distribution for a network
