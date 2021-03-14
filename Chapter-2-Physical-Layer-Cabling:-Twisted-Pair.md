@@ -74,3 +74,100 @@
   - The proper term for the RJ-45 modular plug
 - Patch cable
   - Used to make the physical connection from the computer to the wall plate
+
+**2-3 Unshielded Twisted-Pair Cable:**
+
+- UTP
+  - Unshielded twisted pair
+- Balanced mode
+  - A situation in which neither wire in the wire pairs connects to ground
+- Fast ethernet
+  - An ethernet system operating at 100Mbps
+- Network congestion
+  - A slowdown on network data traffic movement
+- Bottlenecking
+  - Another term for network congestion
+- Gigabit ethernet
+  - 1000Mbps ethernet
+- Full-duplex
+  - Refers to the capability to transmit and receive at the same time
+- CAT7/7a and CAT6a
+  - UTP cable standards that support 10Gbps data rates for a length of 100 meters
+- 10GBASE-T
+  - 10Gbps over twisted-pair copper
+- STP
+  - Shielded twisted-pair
+- EMI
+  - Electromagnetic interference
+
+**2-4 Terminating CAT6/5E/5 UTP Cables:**
+
+- T568A
+  - Wire color guidelines specified in the EIA/TIA 568-A standard
+- T568B
+  - Wire color guidelines specified in the EIA/TIA 568-B standard
+- Color map
+  - The specification of which wire color connects to each pin on a connector
+
+| Pin Number | 568A Wire Color | 568B Wire Color |
+| ---------- | --------------- | --------------- |
+| 1 | White-green | White-orange |
+| 2 | Green | Orange |
+| 3 | White-orange | White-green |
+| 4 | Blue | Blue |
+| 5 | White-blue | White-blue |
+| 6 | Orange | Green | 
+| 7 | White-brown | White-brown |
+| 8 | Brown | Brown |
+
+- TX
+  - Abbreviation for transmit
+- RX
+  - Abbreviation for receive
+- Straight-through cable
+  - A cable in which the wire pairs in the cable connect to the same pin numbers on each end
+- Wiremap
+  - A graphical or text description of the wire connections from pin to pin
+- Crossover cable
+  - A cable in which the transmit and receive wire pairs are crossed
+
+**2-5 Cable Testing and Certification:**
+
+- Link
+  - The point from one cable termination to another
+- Full channel
+  - All the link elements from the wall plate to the hub or switch
+- Attenuation
+  - The amount of loss in the signal strength as it propagates down a wire or fiber strand
+  - Also called insertion loss
+- Near-end crosstalk (NEXT)
+  - A measure of the level of crosstalk or signal coupling within a cable, with a high NEXT (dB) value being desirable
+- Crosstalk
+  - Signal coupling in a cable
+
+**2-6 Gigabit Ethernet Over Copper:**
+
+- 10GBASE-T
+  - 10Gbps over twisted-pair copper cable
+- IEEE 802.3an-2006 10GBASE-T
+  - The standard for 10Gbps
+- Alien crosstalk (AXT)
+  - Unwanted signal coupling from one permanent link to another
+- PSANEXT
+  - Power sum alien near-end crosstalk
+- PSAACRF
+  - Power sum alien attenuation to crosstalk ratio
+- F/UTP
+  - Foil over twisted-pair cabling
+- TCL
+  - Transverse conversion loss
+- ELTCTL
+  - Equal level transverse conversion transfer loss
+- LCL
+  - Longitudinal conversion loss
+- TCTL
+  - Transverse conversion transfer loss
+- Multilevel encoding
+  - A technique used to reduce the bandwidth required to transport data
+- Hybrid echo cancellation circuit
+  - A circuit that removes the transmitted signal from the receive signal
