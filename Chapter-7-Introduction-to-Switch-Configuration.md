@@ -60,3 +60,17 @@
   - A PoE switch that is used to provide power to a PD when a powered Ethernet port is not available
 - Resistive Power Discovery
   - The process of looking for devices that support PoE and have a25kΩ resistor connected between the transmit and receive pairs
+- PoE+
+  - A new version of PoE
+  - Based on IEEE 802.3at
+
+**7-7 Switch Security:**
+- 802.1x
+  - An IEEE standard protocol for access control and authentication
+  - Also called dot1x
+- Switch Port Security (Port Security)
+  - Switch commands used to restrict a port's ingress traffic by limiting the MAC addresses that are allowed to send traffic into the port
+- BPDU guard
+  - An option that is used to prevent STP PortFast from receiving any BPDU message to modify the spanning-tree topology
+- Root guard
+  - An STP feature that allows participation in spanning-tree and BPDU messages as long as the attached device does not attempt to become the root bridge
