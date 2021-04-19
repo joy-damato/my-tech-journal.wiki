@@ -1,0 +1,5 @@
+# Lab 12.2 - Building a WLAN in Packet Tracer
+
+**Summary:** We configured an access point, allowed for remote access from PCs as well as wireless connectivity with WPA2 security. We manually configured PC wireless connectivity by entering the router SSID and password. We will also use the Dynamic Host Configuration Protocol (DHCP) to use a special group of IP addresses that have been assigned for LAN use only and can never be routed on the Internet.
+
+**Reflection:** At first, I thought this lab was going to be difficult but while going through it, I only had a few difficulties. The biggest difficulty was for deliverable 2 when I had to do a PDU test from laptop 2 to the web server. First, I did the wrong connection from the router to the wireless router and the web server and then I forgot to add the IP addresses to the routers and web server. Everything else wasn't too bad but for some reason, I felt this lab was more complex than it needed to be. Overall, not a bad lab but not miserable and was actually enjoyable.
