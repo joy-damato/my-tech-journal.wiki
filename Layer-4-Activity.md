@@ -2,7 +2,7 @@
 
 **Summary:** In this lab, we examined a web browser-based TCP connection from your Xubuntu client to a server of our choice.
 
-**Reflection:** 
+**Reflection:** At first, I was struggling with getting a connection to a web server but then I finally got a connection to google.com. I did have something different than the provided video when we had to follow the TCP stream so I'm not sure what happened there. Overall, this lab was a bit confusing in the beginning but it all figured itself out in the end.
 
 **Useful Commands:**
 
