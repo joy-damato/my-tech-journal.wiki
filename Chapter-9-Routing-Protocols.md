@@ -91,4 +91,78 @@ Examples of route metrics:
   - A situation in which data is forwarded back to the router that sent the data packets
 
 **9-5 Configuring RIP and RIP V2:**
-- 
+- Advertise
+  - To share route information
+- Class Network Address
+  - The network portion of an IP address
+  - Based on the class of the network
+- Classful addressing
+  - Addressing that requires the network portion of a particular network address
+- Contiguous networks
+  - Networks and routes that have the same class network address
+- Show IP protocol (sh IP protocol)
+  - The command that displays the routing protocol running on the router
+
+**9-6 Link State Protocols:**
+- Link state protocol
+  - A type of protocol that establishes a relationship with a neighboring router and uses router advertisements to build routing tables
+- OSPF
+  - Open Shortest Path First
+- IETF
+  - Internet Engineering Task Force
+- Link state advertisement (LSA)
+  - An announcement of updated link state information when routes change
+- "Hello" packets
+  - Packets used with the OSPF protocol to verify that links are still communicating
+- Areas
+  - Smaller OSPF networks partitioned from a large OSPF network
+- Backbone
+  - The primary path for data traffic to and from destinations and sources in a campus network
+- Variable-length subnet masks
+  - Subnet masks that better fit the needs of a network, thereby minimizing the waste of IP addresses when interconnecting subnets
+
+Advantages and Disadvantages of OSPF
+| Advantages | Disadvantages |
+| ---------- | ------------- |
+| Not proprietary; available for use by all vendors | Can be very complicated to implement |
+| Link state changes are immediately reported, which enables rapid convergence | Is process intensive due to routing table calculations |
+| Consumes very little network bandwidth | Intermittent routes that are going up and down create excessive LSA updates; this is called route flapping |
+| Uses VLSM | Uses areas to partition the network into smaller networks, minimizing the number of route calculations |
+
+- Route flapping
+  - Intermittent routes going up and down creating excessive LSA updates
+- IS-IS
+  - Intermediate System to Intermediate System
+- NET
+  - In IS-IS
+  - The Network Entity Title
+
+**9-7 Configuring the Open Shortest Path First (OSPF) Routing Protocol:**
+- router ospf [process id]
+  - The command used to enable OSPF routing
+- Network number
+  - Another name for the IP subnet
+- Wildcard bits
+  - The inverse mask bits used to match network IP addresses to interface IP addresses
+- Area 0
+  - In OSPF, the root area, or backbone, for the network
+
+**9-8 Advanced Distance Vector Protocol: Configuring Enhanced Interior Gateway Routing Protocol (EIGRP):**
+- EIGRP
+  - Enhanced Interior Gateway Routing Protocol
+
+Four Components of EIGRP:
+| Component | Description |
+| --------- | ----------- |
+| Neighbor Discovery/Recovery | Learns about other routers on directly attached networks, can discover whether neighbor routers are unreachable, is accomplished by periodically sending "Hello" packets, which are used to verify a neighbor router is functioning |
+| Reliable Transport Protocol | Can guarantee delivery of EIGRP packets to neighbor routers, both unicast and multicast packet transmission are supported |
+| DUAL Finite State Machine | EIGRP tracks all routes advertised by its neighbors and performs route computation to obtain loop-free routing |
+| Protocol Dependent Modules | Handle network layer, protocol-specific requirements, uses information to make routing decisions |
+
+**9-9 IPv6 Routing:**
+- RIPng
+  - Routing Information Protocol next generation
+- [rip_tag]
+  - A tag that is used to identify the RIP process
+- OSPFv3
+  - Open Shortest Path First version 3
