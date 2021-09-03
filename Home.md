@@ -1,5 +1,8 @@
 # Joy's Tech Journal
-## Courses
+
+## First Year
 * [[SYS140]]
 * [[NET150]]
+
+## Second Year
 * [[SYS255]]
