@@ -5,5 +5,4 @@
 * [[SYS140]]
 
 ## Second Year
-* [[CSI160]]
 * [[SYS255]]
