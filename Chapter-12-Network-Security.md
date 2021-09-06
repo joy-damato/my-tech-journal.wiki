@@ -1,0 +1,151 @@
+# Chapter 12 - Network Security
+
+**12-2 Intrusion: How Attackers Gain Control of a Network:**
+- Social engineering
+  - A process by which an intruder obtains enough information from people to gain access to the network
+- Password cracking
+  - An attack in which the attacker tries to guess the user's password
+- Dictionary attack
+  - An attack that uses known passwords and many variations (upper and lowercase and combinations) to try to log in to an account
+- Brute-force attack
+  - An attack in which the attacker uses every possible combination of characters to guess the password
+- Packet sniffing
+  - A technique in which the contents of data packets are watched
+- IPsec
+  - IP Security
+- Man-in-the-Middle
+  - An attack in which an attacker can seamlessly place itself in the middle of a conversation between others in order to become the recipient of all information sent by victim computers
+- ARP cache poisoning
+  - An attack in which an attacker changes the MAC addresses of the ARP cache, or "poisons the ARP cache" of victims to the MAC address of the attacker so that conversations get redirected to the attacker
+- Evil twin
+  - A situation in which a rogue wireless access point poses as a legitimate one by broadcasting a legitimate SSID and eavesdrops on the wireless network
+- Session hijacking
+  - Exploiting web session control by stealing a session cookie and using it to establish a session with a remote server that still thinks the session is valid
+- Buffer overflow
+  - A situation that occurs when a program tries to put more data into a buffer than it was configured to hold
+- netstat -a
+  -The command sued to display the ports currently open on a Windows operating system
+- netstat -b
+  - The command used to display the executable involved in creating the connection or listening port
+- Nmap
+  - A Linux and Windows port scanner
+- Penetration testing
+  - Evaluating the security of a user's network
+- Virus
+  - A piece of malicious computer code that, when opened, can damage hardware, software, or other files
+- Worm
+  - A type of virus that attacks computers, typically proliferates by itself, and can deny service to networks
+- Malware
+ - Malicious programs
+- Zero-Day attack
+  - An attack that exploits a software vulnerability that is unknown to the developer
+
+**12-3 Denial of Service:**
+- Denial of Service (DoS)
+  - An attack in which service is denied to a computer, network, or server
+- Directed broadcast
+  - A broadcast that is sent to a specific subnet
+- Permanent DoS (PDoS)
+  - A malicious attack that aims to sabotage hardware and render it useless
+- Spoof
+ - To insert a different IP address in place of an IP packet's source address to make it appear that a packet came from another network
+- Reflective/amplified DoS attack
+  - An attack that uses spoofing to carry out the attack and is a combination of a reflection attack and an amplification attack
+- Coordinated attack
+  - A type of disturbed denial of service attack that is deliberate toward a specific target and orchestrated by a controller source like the command-and-control server in a botnet
+
+**12-4 Security Software and Hardware:**
+- NAQC
+  - Network Access Quarantine Control
+- Firewall
+  - Hardware or software used to protect a computer network
+- Access control list (ACL)
+  - A basic form of firewall protection
+- access-list permit IP any any
+  - The instruction added to the last line of an access list to allow all other data packets to enter and exit the router
+- Demilitarized zone (DMZ)
+  - An area used to isolate servers
+- Packet filtering
+  - Protection in which a limit is placed on the information that can enter the network
+- Proxy server
+  - A setup in which clients go through a proxy to communicate with secure systems
+-  Stateful firewall
+  - A firewall that keeps track of data packet flow
+- Intrusion Detection System (IDS) and Intrusion Prevention System (IPS)
+  - Systems that identify misuse and anomalies on a network
+- Packet shaper
+  - A device that sits between a campus network and an outside network and is configured with a set of rules that are used to prioritize data traffic for shaping the bandwidth
+
+**12-5 Managing Network Access:**
+- Authentication, authorization, and accounting (AAA)
+  - A framework developed to control access to computing resources, enforce policies, and audit usage
+
+**12-6 Introduction to Virtual Private Networks:**
+- VPN
+  - Virtual private network
+- IP tunnel
+  - An IP packet encapsulated in another IP packet
+- GRE
+  - Generic Routing Encapsulation
+- PPP
+  - Point-to-Point Protocol
+- PAP
+  - Password Authentication Protocol
+- CHAP
+  - Challenge Handshake Authentication Protocol
+- MD5
+  - Message Direct 5
+- SHA
+  - The secure hash algorithm
+- EAP
+  - Extensible Authentication Protocol
+- RADIUS
+  - Remote Authentication Dial-In User Service
+- PPTP
+  - Point-to-Point Tunneling Protocol
+- L2F
+  - Layer 2 Forwarding
+- L2TP
+  - Layer 2 Tunneling Protocol
+- AH
+  - Authentication Header
+- ESP
+  - Encapsulating Security Protocol
+- SHA-1
+  - Secure Hash Algorithm
+- DES, 3DES
+  - Data Encryption Standard, Triple Data Encryption Standard
+- AES
+  - Advanced Encryption Standard
+- IKE
+  - Internet Key Exchange
+- ISAKMP
+  - Internet Security Association and Key Management Protocol
+- Diffie-Hellman
+  - Key generation algorithm
+
+**12-7 Wireless Security:**
+- Jamming
+  - The wireless network is overwhelmed with wireless traffic, thereby jamming the network
+- SSID
+  - Service set identifier
+- Beacon
+  - Used to identify a wireless link
+- Open authentication
+  - Basically a null authentication that can enable any client to authenticate to an AP
+- Shared key authentication
+  - Both the client and the access point share a key called a pre-shared key (PSK)
+- WEP
+  - Wired equivalent privacy
+- WPA
+  - Wi-Fi Protected Access
+- TKIP
+  - Temporal Key Integrity Protocol
+- CCMP
+  - Counter Mode with Cipher Block Chaining Message Authentication Code Protocol
+- LEAP
+  - A wireless security system used by Cisco
+- War drive
+  - A process in which attackers search for locations with an open wireless network or a weak wireless network, so that they can gain more access to collect information or data of connecting users
+- War chalking
+  - This is the next step after war drive, which is to leave marks or symbols to notify other hackers about the wireless vulnerabilities of the location
