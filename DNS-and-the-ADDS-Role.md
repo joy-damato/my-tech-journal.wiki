@@ -4,7 +4,7 @@
 
 **Reflection:** Before starting this lab, I thought that this lab was gonna take me a while because the instructions doc is 23 pages long. The lab took some time and I had a bit of trouble with some of the instructions but I eventually finished it with everything working, which is great or else I messed up somewhere and that would take a lot of time to figure out how to fix it. Creating a DNS server wasn't as hard as I thought it was and I learned that I learned that I need to read the instructions more carefully, especially when the solution to the error is on the next page.
 
-**Notes from today:**
+## **Notes from today:**
 
 ### Microsoft Active Directory
 - Super powerful
