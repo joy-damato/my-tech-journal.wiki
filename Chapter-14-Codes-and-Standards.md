@@ -1,0 +1,76 @@
+# Chapter 14 - Codes and Standards
+
+**14-2 Safety Standards and Codes:**
+- OSH Act
+  - Occupational Safety and Health Act
+- OSHA
+  - Occupational Safety and Health Administration
+- NFPA
+  - National Fire Protection Association
+- CFR
+  - Code of Federal Regulations
+- EAP
+  - Emergency action plan
+- FPP
+  - Fire prevention plan
+- SDS
+  - Safety data sheets
+- MSDS
+  - Material safety data sheets
+- HVAC
+  - Heating, ventilation, and air-conditioning
+- Biometric Systems
+  - Systems that measure and analyze specific characteristics of the human body for the purpose of authentication
+- FERPA
+  - Family Educational Rights and Privacy Act
+- FISMA
+  - Federal Information Security Management Act
+- GLBA
+  - Gramm-Leach-Bliley Act
+- HIPAA
+  - Health Insurance Portability and Accountability Act
+- PCI DSS
+  - Payment Card Industry Data Security Standard
+
+**14-4 Business Policies, Procedures, and Other Best Practices:**
+- MOU
+  - Memorandum of understanding
+- SLA
+  - Service level agreement
+- MSA
+  - Master service agreement
+- MLA
+  - Master license agreement
+- NDA
+  - Non-disclosure agreement
+- SOW
+  - Statement of work
+
+**14-5 Business Continuity and Disaster Recovery:**
+- MTBF (Mean Time Between Failure)
+  - Measures the system's reliability by identifying the average time between failures
+- MTTF (Mean Time to Failure)
+  - Predicts the equipment runtime before a failure requires the equipment to be replaced
+- MTTR (Mean Time to Recover to Repair)
+  - Measures the average time it takes to bring a system back from failure
+- Full backup
+  - Most complete type of backup
+  - Where all data is copied to a designed backup location or medium
+  - Can take a long time, depending on the size of the source
+  - Can also take up a large amount of storage space if archives need to be kept
+- Differential backup
+  - Includes all data that has changed since the last full backup
+  - The first differential backup copy is a full backup, and the subsequent backups are the differences from the previous full backup copy
+  - Take less time and less storage space than do full backups
+- Incremental backup
+  - Only include data that has changed since the previous backup copy
+  - The first incremental backup copy is a full backup, and subsequent backups are the differences from the previous copies
+  - Generally takes the least time and the least storage space
+- Cold site
+  - An empty facility with only power and cooling, but no equipment or racks
+- Warm site
+  - A not-yet-operational facility with power, cooling, and rack space
+  - The equipment is onsite but not racked or powered up
+- Hot site
+  - A full-blown operational facility with power, cooling, and equipment racked and powered up and connected to the network
+  - Is a duplicate of the current data center
