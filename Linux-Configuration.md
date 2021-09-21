@@ -4,6 +4,13 @@
 
 **Reflection:** Today's lab was decently easy with a few errors along the way. I definitely got stuck along the way but eventually figured it out. There isn't too much to say about this lab because there wasn't a lot of new information that needs to be mentioned.
 
+**How to Set Static IP address in CentOS Linux:**
+1. First use nmtui command to get nmtui application
+2. Click "edit connection"
+3. Move over to "edit"
+4. All the IPv4 information pops up.
+
+
 **New Linux commands:**
 - SSH
   - Means secure shell
