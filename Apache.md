@@ -10,5 +10,7 @@
 
 **Apache Installation and firewall-cmd Configuration:** 
 
-SSH restart command: sudo systemctl restart sshd.services
+SSH restart command (not from root): sudo systemctl restart sshd.services
 
+
+# [Good Resource](https://github.com/Chromosom3/TechNotes/wiki/Setting-up-Apache-Web-Server-(SYS-255))
