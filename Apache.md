@@ -2,7 +2,7 @@
 
 **Summary:** The objectives of this lab is the setup web01, install httpd, configure httpd, and join web01 to the AD domain.
 
-**Reflection:** 
+**Reflection:** I thought this lab was going to be difficult when we were going over it in class and I was right. I had trouble trying to join the realm and it was all because I used the wrong admin account. I also had some problems with the DHCP server, which was the lab before this one. I know that the instructions are not gonna get easier but I still had some trouble following them. Overall, it was just how I expected.
 
 **How to join Linux Domain:** 
 
@@ -12,26 +12,26 @@ Command to list joined realms: realm list
 
 **Apache Installation and firewall-cmd Configuration:** 
 
-systemctl enable httpd This will enable the server to auto-start on boot.
+Command to enable the server to auto-start on boot: systemctl enable httpd
 
-systemctl start httpd This will start the service.
+Command to start the service: systemctl start httpd
 
-systemctl status httpd This will allow you to see the status of the Apache service.
+Command to allow you to see the status of the Apache service: systemctl status httpd
 
-systemctl reload httpd This will reload the current Apache configuration.
+Command to reload the current Apache configuration: systemctl reload httpd
 
-systemctl restart httpd This will restart the Apache server.
+Command to restart the Apache server: systemctl restart httpd
 
-firewall-cmd --add-service=http --permanent This will add a firewall rule for port 80 (HTTP).
+Command to add a firewall rule for port 80 (HTTP): firewall-cmd --add-service=http --permanent
 
-firewall-cmd --add-service=https --permanent This will add a firewall rule for port 443 (HTTPS).
+Alternative command to the one above and specifies port instead of service: firewall-cmd --add-port=80/tcp --permanent
 
-firewall-cmd --reload This will update the firewall to apply the changes.
+Command to add a firewall rule for port 443 (HTTPS): firewall-cmd --add-service=https --permanent
 
-firewall-cmd --list-services This will allow you to see what services are allowed through the firewall.
+Command to update the firewall to apply the changes: firewall-cmd --reload
 
-firewall-cmd --list-all This will allow you to see what services are allowed through the firewall and ports.
+Command to allow you to see what services are allowed through the firewall: firewall-cmd --list-services
 
-firewall-cmd --add-port=80/tcp --permanent Alternative to the first one. This specifies port instead of service.
+Command to allow you to see what services are allowed through the firewall and ports: firewall-cmd --list-all
 
 # [Good Resource](https://github.com/Chromosom3/TechNotes/wiki/Setting-up-Apache-Web-Server-(SYS-255))
