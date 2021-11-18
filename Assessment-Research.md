@@ -4,6 +4,8 @@
 
 **Reflection:** I had some trouble with adding a new virtual machine to my vSphere for testing and I couldn't take a screenshot of my web01 so I just reset web01 because it's gonna get deleted anyway so it's okay if I mess it up. For CentOS configuration, I followed the directions from the Apache Lab because that was the lab that we configured web01 for the first time and got it working properly. For installing WordPress onto the CentOS server, I used a website (the link is located under "How to Install WordPress on CentOS 7 Server") with all the steps on how to install it through the testing web01 virtual machine.
 
+**Update Reflection:** I started researching this on 
+
 ## **How to Configure CentOS 7 Server:**
 > For this section, I used the Apache Lab Instructions as a resource.
 
@@ -146,26 +148,67 @@ Command to edit the new wp-config.php file: `vi wp-config.php`
 
 **Step 4:** Check if your server is up and running on either wks02 or ad02, just like before. There should be a welcome message where you have to select what language you want. If you got that message, then congrats! You successfully installed WordPress onto your CentOS server.
 
-Use this http format to locate your WordPress website: http://(server domain name or IP address)/wp-admin
+Use this http format to locate your WordPress website: http://(IP address)/wp-admin
 
 ## **Troubleshooting and Verifying PHP:**
 > "The most common issue with PHP is, that it may not be fully up to date in order for it to work with the newer versions of WordPress."
+> For this section, I used this website (you have to scroll down a bit) as a resource: [LINK](https://www.liquidweb.com/kb/how-to-install-wordpress-on-centos-7/)
 
-**Step 1:** First, you need to change directories to the public_html directory and create a file called phpinfo.php. Then, you need to add some scripting code, which is written below. Then, go back to your website but add "/phpinfo.php" to the end of it. Then, double-check that the correct yum packages are installed. You then need to enable the PHP 7.2 remi repository by editing the corresponding file in the `/etc/yum.repos.d` directory (the code is also listed below). Then, update `yum`. Then, you need to install, enable, and start php fpm with the corresponding commands. Finally, don't forget to restart Apache so it can be changed.
+**Step 1:** First, you need to change directories to the public_html directory and create a file called info.php. Then, you need to add some scripting code, which is written below. Then, go back to your website but add "/info.php" to the end of it. Then, double-check that the correct yum packages are installed. You then need to enable the PHP 7.2 remi repository by editing the corresponding file in the `/etc/yum.repos.d` directory (the code is also listed below). Then, update `yum`. Then, you need to install, enable, and start php fpm with the corresponding commands. Finally, don't forget to restart Apache so it can be changed.
 
-Command to create new phpinfo.php file: `touch phpinfo.php`
+Command to create new info.php file: `touch info.php`
 
-Command to give access permissions to the file: `chmod 644 phpinfo.php`
+Command to give access permissions to the file: `chmod 644 info.php`
 
-Code to add to phpinfo.php file:
+Code to add to info.php file:
 ```html
 <?php
 // Show all information, defaults to INFO_ALL
 phpinfo();
 ?>
 ```
-URL to get to phpinfo.php webpage: http://(server domain name or IP address)/phpinfo.php
+URL to get to phpinfo.php webpage: http://(IP address)/phpinfo.php
 
 Command to double-check if correct yum packages are installed: `yum install http://rpms.remorepo.net/enterprise/remi-release-7.rpm`
 
-Command to edit remi-php72 file (first change directories to /etc/yum/repos.d): `vi 
+Command to edit remi-php72 file (first change directories to /etc/yum/repos.d): `vi remi-php72.repo` **and changed "enabled" to 1**
+
+Command to check PHP version of php-fpm packages: `php --version`
+
+Command to install php-fpm packages: `yum install php-fpm php-gd php-pdo php-mbstring php-pear -y`
+
+Command to enable php-fpm: `systemctl enable php-fpm`
+
+Command to start php-fpm: `systemctl start php-fpm`
+
+Command to restart Apache: `service httpd restart`
+
+## **If you get an error message about not having mySQL installed:**
+> For this section, I used this website as a resource: [LINK](https://www.rosehosting.com/blog/how-to-fix-the-missing-mysql-extension-error-in-wordpress/)
+
+**Step 1:** Check the PHP version.
+
+Command to check PHP version: `php --version`
+
+**Step 2:** Create info.php file with following code.
+
+Code to add to new info.php file:
+```html
+<?PHP phpinfo(); ?>
+```
+
+**Step 3:** Restart your Apache server and then restart your PHP-FPM service.
+
+Command to restart Apache: `service httpd restart`
+
+Command to restart PHP-FPM service: `systemctl restart php-fpm`
+
+URL to get to admin settings of WordPress server: http://(IP address)/wp-admin
+
+URL to get to WordPress Homepage: http://(IP address)
+
+TIP: Under the root/(name of database) directory, make sure to delete the default index.html file!
+
+## **You did it!**
+
+Yay! You successfully installed WordPress on your CentOS server! I'm proud of you!
