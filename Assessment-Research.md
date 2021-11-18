@@ -1,10 +1,10 @@
 # Assessment Research
 
-**Summary:** When you come in next week, web01 will be gone and will be replaced by blog01. Your job will be to configure a new server and install blogging or content management software. We are telling you exactly what this assessment will look like. With proper research and rehearsal, there is no reason to not do decisively well on this assessment. Properly rehearsed, this assessment can take approximately.
+**Summary:** When you come in next week, web01 will be gone and will be replaced by blog01. Your job will be to configure a new server and install blogging or content management software. We are telling you exactly what this assessment will look like. With proper research and rehearsal, there is no reason to not do decisively well on this assessment. Properly rehearsed, this assessment can take approximately. I chose to install WordPress onto my Linux CentOS server.
 
 **Reflection:** I had some trouble with adding a new virtual machine to my vSphere for testing and I couldn't take a screenshot of my web01 so I just reset web01 because it's gonna get deleted anyway so it's okay if I mess it up. For CentOS configuration, I followed the directions from the Apache Lab because that was the lab that we configured web01 for the first time and got it working properly. For installing WordPress onto the CentOS server, I used a website (the link is located under "How to Install WordPress on CentOS 7 Server") with all the steps on how to install it through the testing web01 virtual machine.
 
-**Update Reflection:** I started researching this on 
+**Update Reflection:** I started researching this around midnight, turning from Wednesday 11/17/2021 to Thursday 11/18/2021, and just finished all my research with a pretty good looking website (don't worry I will make the real assessment website super pretty since we have 24 hours to turn in the assessment). It's currently 7:30 am on Thursday 11/18/2021 so I've been documenting and researching how to install WordPress. I had a few problems towards the end but I was cruising for the majority of the time. I also included all the solutions to problems I had during this first trial run so in case I ran into the same problems during the assessment I have some bases already covered.
 
 ## **How to Configure CentOS 7 Server:**
 > For this section, I used the Apache Lab Instructions as a resource.
@@ -50,6 +50,19 @@ Command to restart sshd: ` systemctl restart sshd`
 **Step 6:** Using either ssh in Powershell or PuTTY in wks02 or ad02, check to make sure the server is running an active session. Try a few commands like `nslookup` or `ping`. 
 
 ### If everything is working and the `nslookup` or `ping` commands are successful, then woohoo! You successfully configured your CentOS server!
+
+## **How to join a Linux Domain:**
+> Each Linux system has their own Local credentials (/etc/passwd and /etc/shadow), while Windows has both Local account and centralized AD domain accounts. We are going to leverage Windows ADDS to consolidate our future Linux accounts. The ability to easily join a Linux system to a Windows Active Directory Domain is a huge win for centralized account management and security.
+
+**Step 1:** You need to install realmd using the command below.
+
+Command to install realmd: `sudo yum install realmd samba samba-common oddjob oddjob-mkhomedir sssd`
+
+**Step 2:** Use the command below to join the local domain.
+
+Command to join domain: `realm join --user=(ad02 adm account)@(name of domain).local (name of domain).local`
+
+Command to list all realms: `realm list`
 
 ## **How to Install LAMP on CentOS Server:**
 > Your server needs LAMP (Linux, Apache, MySQL/MariaDB, PHP) installed in order to install WordPress. I used this website as a resource: [LINK](https://www.liquidweb.com/kb/install-lamp-stack-centos-7/)
