@@ -29,6 +29,8 @@ Command to configure network settings: `nmtui`
 
 TIP #1: Use 10.0.5.2 for the gateway address and use 10.0.5.6 for the DNS server address. Ue an IP address of your choice and don't forget to add the subnet mask in the form of "/24".
 
+**TIP #2: DON'T FORGET TO ADD BLOG01 TO DNS AND ADDS IN AD02!!**
+
 **Step 4:** If you already don't have OpenSSH, you need to install it using the `yum` command. Disable remote root ssh access within the PermitRootLogin with the no flag in /etc/ssh/sshd_config file.
 
 Command to install OpenSSH: `sudo yum -y install openssh-server openssh-clients`
